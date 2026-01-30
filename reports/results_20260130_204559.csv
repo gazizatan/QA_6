@@ -1,0 +1,4 @@
+test_id,username,password,expected_outcome,expected_message,actual_outcome,actual_message,status,error_details
+TC01,student,Password123,SUCCESS,Logged In Successfully,SUCCESS,Logged In Successfully,PASSED,
+TC02,wronguser,Password123,ERROR,Your username is invalid!,ERROR,Your username is invalid!,PASSED,
+TC03,student,WrongPass,ERROR,Your password is invalid!,ERROR,Your password is invalid!,PASSED,

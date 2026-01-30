@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DDT Test Report</title>
+  <style>
+    body{font-family:Arial,Helvetica,sans-serif;margin:24px;color:#111;}
+    h1{font-size:20px;margin:0 0 8px;}
+    .meta{color:#555;font-size:13px;margin-bottom:16px;}
+    table{border-collapse:collapse;width:100%;font-size:14px;}
+    th,td{border:1px solid #ddd;padding:8px;vertical-align:top;}
+    th{background:#f5f5f5;text-align:left;}
+    .pass{color:#0a6a0a;font-weight:600;}
+    .fail{color:#b00020;font-weight:600;}
+  </style>
+</head>
+<body>
+  <h1>DDT Test Report</h1>
+  <div class="meta">Source: results_20260130_204719.csv | Generated: 2026-01-30 20:47:19</div>
+  <table>
+    <thead>
+      <tr>
+        <th>Test</th>
+        <th>Expected Result</th>
+        <th>Actual Result</th>
+        <th>Pass/Failed</th>
+        <th>Comments</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>TC01</td>
+        <td>SUCCESS | Logged In Successfully</td>
+        <td>SUCCESS | Logged In Successfully</td>
+        <td class="pass">PASSED</td>
+        <td>Logged In Successfully</td>
+      </tr>
+      <tr>
+        <td>TC02</td>
+        <td>ERROR | Your username is invalid!</td>
+        <td>ERROR | Your username is invalid!</td>
+        <td class="pass">PASSED</td>
+        <td>Your username is invalid!</td>
+      </tr>
+      <tr>
+        <td>TC03</td>
+        <td>ERROR | Your password is invalid!</td>
+        <td>ERROR | Your password is invalid!</td>
+        <td class="pass">PASSED</td>
+        <td>Your password is invalid!</td>
+      </tr>
+    </tbody>
+  </table>
+</body>
+</html>
